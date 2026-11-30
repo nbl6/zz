@@ -6,21 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - lei
   type: vless
-  server: 8.6.112.86
-  port: 443
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: freeceshi6.frii.site
-  network: ws
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: freeceshi6.frii.site
-- name: 🌐 其他地区 (Other) 02 - lei
-  type: vless
-  server: 104.18.42.98
+  server: 104.16.10.48
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -32,9 +18,23 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 02 - lei
+  type: vless
+  server: 188.114.96.3
+  port: 443
+  uuid: 5b716e51-489e-4e97-b5c8-dd10803eff93
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.Dev
+  network: ws
+  ws-opts:
+    path: Telegram+channel+:+@pandavpntc
+    headers:
+      Host: snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.Dev
 - name: 🌐 其他地区 (Other) 03 - lei
   type: vless
-  server: 104.17.50.227
+  server: 104.16.10.22
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -48,7 +48,7 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 04 - lei
   type: vless
-  server: 104.17.50.227
+  server: 104.19.164.155
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -62,21 +62,20 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 05 - lei
   type: vless
-  server: 141.101.120.172
-  port: 2053
-  uuid: cc05513b-39fb-2d7c-4adb-9235906eedb8
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: demsnp.welnax.ir
   network: ws
   ws-opts:
-    path: /d0420e4972
+    path: /
     headers:
-      Host: demsnp.welnax.ir
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
 - name: 🌐 其他地区 (Other) 06 - lei
   type: vless
-  server: 104.17.210.74
+  server: 104.24.31.89
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -90,7 +89,7 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 07 - lei
   type: vless
-  server: 104.16.10.234
+  server: 104.16.0.1
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -104,21 +103,21 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 08 - lei
   type: vless
-  server: 104.19.48.107
+  server: 172.66.47.45
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 92bc7ca2-cc42-4894-aea9-a0c3907b2dd6
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: audit-opt-roommate-trademarks.trycloudflare.com
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /vl-92bc7ca2
     headers:
-      Host: jp3.yohototo.top
+      Host: audit-opt-roommate-trademarks.trycloudflare.com
 - name: 🌐 其他地区 (Other) 09 - lei
   type: vless
-  server: 172.67.217.240
+  server: 188.114.98.0
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -132,7 +131,7 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 10 - lei
   type: vless
-  server: 188.114.98.0
+  server: 172.67.217.240
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -146,7 +145,7 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 11 - lei
   type: vless
-  server: 188.114.98.0
+  server: 104.16.10.2
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -160,7 +159,7 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 12 - lei
   type: vless
-  server: 162.159.254.3
+  server: 104.16.10.56
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -174,89 +173,33 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 13 - lei
   type: vless
-  server: 188.114.97.6
+  server: 104.27.204.44
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: 9t94rOaC1ew8n93SdrQ.pAgeS.DEV
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /vl/x1qQUZWxHs5IRVeRUjz7AteYS?ed=2560
     headers:
-      Host: jp3.yohototo.top
+      Host: 9t94roac1ew8n93sdrq.pages.dev
 - name: 🌐 其他地区 (Other) 14 - lei
   type: vless
-  server: 104.16.10.185
+  server: 172.64.147.154
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /
     headers:
-      Host: jp3.yohototo.top
+      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
 - name: 🌐 其他地区 (Other) 15 - lei
-  type: vless
-  server: 104.21.6.186
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 16 - lei
-  type: vless
-  server: leviko-us4350.shopingggg.ir
-  port: 443
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: freeceshi6.frii.site
-  network: ws
-  ws-opts:
-    path: /proxyip
-    headers:
-      Host: freeceshi6.frii.site
-- name: 🌐 其他地区 (Other) 17 - lei
-  type: vless
-  server: 104.16.0.1
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 18 - lei
-  type: vless
-  server: 104.19.12.94
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 19 - lei
   type: vless
   server: 104.16.10.2
   port: 443
@@ -270,7 +213,35 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 20 - lei
+- name: 🌐 其他地区 (Other) 16 - lei
+  type: vless
+  server: 104.21.70.21
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 17 - lei
+  type: vless
+  server: 104.18.41.190
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ex3r.qzz.io
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
+- name: 🌐 其他地区 (Other) 18 - lei
   type: vless
   server: 104.21.0.87
   port: 443
@@ -284,21 +255,35 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 21 - lei
+- name: 🌐 其他地区 (Other) 19 - lei
   type: vless
-  server: 104.21.6.186
+  server: 104.24.225.89
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: ded6b789-7b6a-40c5-8ac6-0834065b2f17
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: h3oy24v7nkwv4n7kp-Z.pAGes.dEV
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /vl/T7JVwvCjRY2gfoMgfat?ed=2560
     headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 22 - lei
+      Host: h3oy24v7nkwv4n7kp-z.pages.dev
+- name: 🌐 其他地区 (Other) 20 - lei
+  type: vless
+  server: 172.64.146.66
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ex3r.qzz.io
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
+- name: 🌐 其他地区 (Other) 21 - lei
   type: vmess
   server: chatgpt.com
   port: 8443
@@ -314,149 +299,23 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 22 - lei
+  type: vless
+  server: 104.24.0.1
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 23 - lei
   type: vless
-  server: 104.21.0.87
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 24 - lei
-  type: vless
-  server: 172.66.44.211
-  port: 443
-  uuid: 92bc7ca2-cc42-4894-aea9-a0c3907b2dd6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: audit-opt-roommate-trademarks.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /vl-92bc7ca2
-    headers:
-      Host: audit-opt-roommate-trademarks.trycloudflare.com
-- name: 🌐 其他地区 (Other) 25 - lei
-  type: vless
-  server: 104.19.164.155
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 26 - lei
-  type: vless
-  server: 104.16.10.2
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 27 - lei
-  type: vless
-  server: 162.159.254.3
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 28 - lei
-  type: vless
-  server: 172.67.217.240
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 29 - lei
-  type: vless
-  server: 104.27.46.35
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 30 - lei
-  type: vless
-  server: 104.16.10.104
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 31 - lei
-  type: vless
-  server: 104.19.48.107
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 32 - lei
-  type: vless
-  server: 104.21.70.21
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 33 - lei
-  type: vless
-  server: 172.67.217.240
+  server: 104.16.111.102
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -496,16 +355,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 21 - lei
   - 🌐 其他地区 (Other) 22 - lei
   - 🌐 其他地区 (Other) 23 - lei
-  - 🌐 其他地区 (Other) 24 - lei
-  - 🌐 其他地区 (Other) 25 - lei
-  - 🌐 其他地区 (Other) 26 - lei
-  - 🌐 其他地区 (Other) 27 - lei
-  - 🌐 其他地区 (Other) 28 - lei
-  - 🌐 其他地区 (Other) 29 - lei
-  - 🌐 其他地区 (Other) 30 - lei
-  - 🌐 其他地区 (Other) 31 - lei
-  - 🌐 其他地区 (Other) 32 - lei
-  - 🌐 其他地区 (Other) 33 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -534,15 +383,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 21 - lei
   - 🌐 其他地区 (Other) 22 - lei
   - 🌐 其他地区 (Other) 23 - lei
-  - 🌐 其他地区 (Other) 24 - lei
-  - 🌐 其他地区 (Other) 25 - lei
-  - 🌐 其他地区 (Other) 26 - lei
-  - 🌐 其他地区 (Other) 27 - lei
-  - 🌐 其他地区 (Other) 28 - lei
-  - 🌐 其他地区 (Other) 29 - lei
-  - 🌐 其他地区 (Other) 30 - lei
-  - 🌐 其他地区 (Other) 31 - lei
-  - 🌐 其他地区 (Other) 32 - lei
-  - 🌐 其他地区 (Other) 33 - lei
 rules:
 - MATCH,PROXIES
