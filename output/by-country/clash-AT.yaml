@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇦🇹 AT 01 - lei
   type: ss
-  server: leviko-at8730.shopingggg.ir
+  server: 82.110.60.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -32,10 +32,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 04 - lei
   type: vmess
-  server: leviko-at5939.shopingggg.ir
+  server: 154.47.19.225
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -54,7 +54,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇦🇹 AT 06 - lei
   type: vmess
   server: leviko-at5939.shopingggg.ir
@@ -67,8 +67,15 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇹 AT 07 - lei
+  type: ss
+  server: leviko-at8730.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 08 - lei
   type: vmess
-  server: 154.47.19.225
+  server: leviko-at5939.shopingggg.ir
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -76,20 +83,13 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 08 - lei
+  servername: ''
+- name: 🇦🇹 AT 09 - lei
   type: ss
   server: 152.53.1.57
   port: 8388
   cipher: chacha20-ietf-poly1305
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
-- name: 🇦🇹 AT 09 - lei
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇹 AT 10 - lei
   type: vmess
@@ -103,6 +103,97 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 11 - lei
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: /?telegram---planb_net---planb_net---planb_net---planb_net
+- name: 🇦🇹 AT 12 - lei
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 13 - lei
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 14 - lei
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 15 - lei
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 16 - lei
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: 🇦🇹 AT 17 - lei
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 18 - lei
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 19 - lei
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 20 - lei
   type: vmess
   server: leviko-at5939.shopingggg.ir
   port: 1270
@@ -129,6 +220,15 @@ proxy-groups:
   - 🇦🇹 AT 09 - lei
   - 🇦🇹 AT 10 - lei
   - 🇦🇹 AT 11 - lei
+  - 🇦🇹 AT 12 - lei
+  - 🇦🇹 AT 13 - lei
+  - 🇦🇹 AT 14 - lei
+  - 🇦🇹 AT 15 - lei
+  - 🇦🇹 AT 16 - lei
+  - 🇦🇹 AT 17 - lei
+  - 🇦🇹 AT 18 - lei
+  - 🇦🇹 AT 19 - lei
+  - 🇦🇹 AT 20 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -145,5 +245,14 @@ proxy-groups:
   - 🇦🇹 AT 09 - lei
   - 🇦🇹 AT 10 - lei
   - 🇦🇹 AT 11 - lei
+  - 🇦🇹 AT 12 - lei
+  - 🇦🇹 AT 13 - lei
+  - 🇦🇹 AT 14 - lei
+  - 🇦🇹 AT 15 - lei
+  - 🇦🇹 AT 16 - lei
+  - 🇦🇹 AT 17 - lei
+  - 🇦🇹 AT 18 - lei
+  - 🇦🇹 AT 19 - lei
+  - 🇦🇹 AT 20 - lei
 rules:
 - MATCH,PROXIES
