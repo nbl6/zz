@@ -6,18 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 (Taiwan) 01 - lei",
-        "🇹🇼 中国台湾 (Taiwan) 02 - lei",
-        "🇹🇼 中国台湾 (Taiwan) 03 - lei"
+        "🇵🇭 PH 01 - lei",
+        "🇵🇭 PH 02 - lei",
+        "🇵🇭 PH 03 - lei"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 - lei",
-        "🇹🇼 中国台湾 (Taiwan) 02 - lei",
-        "🇹🇼 中国台湾 (Taiwan) 03 - lei"
+        "🇵🇭 PH 01 - lei",
+        "🇵🇭 PH 02 - lei",
+        "🇵🇭 PH 03 - lei"
       ],
       "url": "https://www.google.com/generate_204"
     },
