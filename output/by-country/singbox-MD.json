@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇲🇩 MD 01 - lei",
+        "🇲🇩 MD 02 - lei",
+        "🇲🇩 MD 03 - lei",
+        "🇲🇩 MD 04 - lei",
+        "🇲🇩 MD 05 - lei"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇲🇩 MD 01 - lei",
+        "🇲🇩 MD 02 - lei",
+        "🇲🇩 MD 03 - lei",
+        "🇲🇩 MD 04 - lei",
+        "🇲🇩 MD 05 - lei"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

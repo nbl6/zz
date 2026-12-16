@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - lei
   type: vmess
-  server: 195.86.42.144
+  server: 82.152.192.118
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,8 +17,8 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 02 - lei
   type: vmess
-  server: 82.152.192.110
-  port: 1270
+  server: 82.152.192.64
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,7 +39,7 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 04 - lei
   type: vmess
-  server: 195.86.42.144
+  server: 188.191.111.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -50,6 +50,28 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 05 - lei
   type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 195.86.42.144
+- name: 🇧🇪 BE 06 - lei
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 07 - lei
+  type: vmess
   server: 82.152.192.110
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -59,6 +81,83 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇪 BE 08 - lei
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 09 - lei
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 10 - lei
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 11 - lei
+  type: vmess
+  server: 82.152.192.21
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 12 - lei
+  type: vmess
+  server: 188.191.111.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 13 - lei
+  type: vmess
+  server: 82.152.192.110
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 14 - lei
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 195.86.42.144
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,6 +168,15 @@ proxy-groups:
   - 🇧🇪 BE 03 - lei
   - 🇧🇪 BE 04 - lei
   - 🇧🇪 BE 05 - lei
+  - 🇧🇪 BE 06 - lei
+  - 🇧🇪 BE 07 - lei
+  - 🇧🇪 BE 08 - lei
+  - 🇧🇪 BE 09 - lei
+  - 🇧🇪 BE 10 - lei
+  - 🇧🇪 BE 11 - lei
+  - 🇧🇪 BE 12 - lei
+  - 🇧🇪 BE 13 - lei
+  - 🇧🇪 BE 14 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -79,5 +187,14 @@ proxy-groups:
   - 🇧🇪 BE 03 - lei
   - 🇧🇪 BE 04 - lei
   - 🇧🇪 BE 05 - lei
+  - 🇧🇪 BE 06 - lei
+  - 🇧🇪 BE 07 - lei
+  - 🇧🇪 BE 08 - lei
+  - 🇧🇪 BE 09 - lei
+  - 🇧🇪 BE 10 - lei
+  - 🇧🇪 BE 11 - lei
+  - 🇧🇪 BE 12 - lei
+  - 🇧🇪 BE 13 - lei
+  - 🇧🇪 BE 14 - lei
 rules:
 - MATCH,PROXIES

@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - lei
   type: vmess
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.82.206.15
 - name: 🇱🇻 LV 02 - lei
   type: vmess
   server: 87.82.206.15
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.82.206.15
 - name: 🇱🇻 LV 03 - lei
   type: vmess
   server: 87.82.206.17
@@ -36,19 +36,95 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.82.206.17
 - name: 🇱🇻 LV 04 - lei
-  type: vless
-  server: 45.38.143.210
-  port: 30584
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
-  servername: m.vk.com
-  client-fingerprint: edge
+  servername: ''
+- name: 🇱🇻 LV 05 - lei
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.17
+- name: 🇱🇻 LV 06 - lei
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇻 LV 07 - lei
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇱🇻 LV 08 - lei
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇻 LV 09 - lei
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇻 LV 10 - lei
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇻 LV 11 - lei
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -58,6 +134,13 @@ proxy-groups:
   - 🇱🇻 LV 02 - lei
   - 🇱🇻 LV 03 - lei
   - 🇱🇻 LV 04 - lei
+  - 🇱🇻 LV 05 - lei
+  - 🇱🇻 LV 06 - lei
+  - 🇱🇻 LV 07 - lei
+  - 🇱🇻 LV 08 - lei
+  - 🇱🇻 LV 09 - lei
+  - 🇱🇻 LV 10 - lei
+  - 🇱🇻 LV 11 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -67,5 +150,12 @@ proxy-groups:
   - 🇱🇻 LV 02 - lei
   - 🇱🇻 LV 03 - lei
   - 🇱🇻 LV 04 - lei
+  - 🇱🇻 LV 05 - lei
+  - 🇱🇻 LV 06 - lei
+  - 🇱🇻 LV 07 - lei
+  - 🇱🇻 LV 08 - lei
+  - 🇱🇻 LV 09 - lei
+  - 🇱🇻 LV 10 - lei
+  - 🇱🇻 LV 11 - lei
 rules:
 - MATCH,PROXIES
