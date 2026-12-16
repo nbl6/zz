@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇿 NZ 01 - lei"
+        "🇳🇿 NZ 01 - lei",
+        "🇳🇿 NZ 02 - lei",
+        "🇳🇿 NZ 03 - lei"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇿 NZ 01 - lei"
+        "🇳🇿 NZ 01 - lei",
+        "🇳🇿 NZ 02 - lei",
+        "🇳🇿 NZ 03 - lei"
       ],
       "url": "https://www.google.com/generate_204"
     },
