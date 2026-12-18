@@ -6,48 +6,32 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - lei
   type: vless
-  server: 104.16.10.56
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 104.17.145.43
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
-      Host: jp3.yohototo.top
+      Host: site.check-looks.space
 - name: 🌐 其他地区 (Other) 02 - lei
-  type: vmess
-  server: 104.16.0.1
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: cf.877774.xyz
+  port: 443
+  uuid: 4c6f143f-21df-3ac5-8ef0-385000000000
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: plain.d346dgss.workers.dev
   network: ws
   ws-opts:
-    path: /ws?ed=2048
+    path: /sync
     headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 03 - lei
-  type: vmess
-  server: 104.21.7.133
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: plain.d346dgss.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,7 +39,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - lei
   - 🌐 其他地区 (Other) 02 - lei
-  - 🌐 其他地区 (Other) 03 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -63,6 +46,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - lei
   - 🌐 其他地区 (Other) 02 - lei
-  - 🌐 其他地区 (Other) 03 - lei
 rules:
 - MATCH,PROXIES
