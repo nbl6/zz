@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 178.83.150.6
 - name: 🇸🇰 SK 04 - lei
   type: vmess
   server: 178.83.150.8
@@ -50,6 +50,17 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 05 - lei
   type: vmess
+  server: 217.79.119.67
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇰 SK 06 - lei
+  type: vmess
   server: 178.83.150.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -58,7 +69,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.83.150.6
+  servername: ''
+- name: 🇸🇰 SK 07 - lei
+  type: vmess
+  server: 217.79.119.67
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,6 +91,8 @@ proxy-groups:
   - 🇸🇰 SK 03 - lei
   - 🇸🇰 SK 04 - lei
   - 🇸🇰 SK 05 - lei
+  - 🇸🇰 SK 06 - lei
+  - 🇸🇰 SK 07 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -79,5 +103,7 @@ proxy-groups:
   - 🇸🇰 SK 03 - lei
   - 🇸🇰 SK 04 - lei
   - 🇸🇰 SK 05 - lei
+  - 🇸🇰 SK 06 - lei
+  - 🇸🇰 SK 07 - lei
 rules:
 - MATCH,PROXIES
