@@ -6,18 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - lei",
-        "🌐 其他地区 (Other) 02 - lei",
-        "🌐 其他地区 (Other) 03 - lei"
+        "🇰🇿 KZ 01 - lei",
+        "🇰🇿 KZ 02 - lei",
+        "🇰🇿 KZ 03 - lei"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - lei",
-        "🌐 其他地区 (Other) 02 - lei",
-        "🌐 其他地区 (Other) 03 - lei"
+        "🇰🇿 KZ 01 - lei",
+        "🇰🇿 KZ 02 - lei",
+        "🇰🇿 KZ 03 - lei"
       ],
       "url": "https://www.google.com/generate_204"
     },
