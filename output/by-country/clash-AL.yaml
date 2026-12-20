@@ -24,6 +24,24 @@ proxies:
   servername: y0ag4t.qevdul.ir
 - name: 🇦🇱 AL 03 - lei
   type: vless
+  server: 78.232.4.117
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: y0ag4t.qevdul.ir
+- name: 🇦🇱 AL 04 - lei
+  type: vless
+  server: 78.232.5.178
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: y0ag4t.qevdul.ir
+- name: 🇦🇱 AL 05 - lei
+  type: vless
   server: 78.232.4.205
   port: 443
   uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
@@ -39,6 +57,8 @@ proxy-groups:
   - 🇦🇱 AL 01 - lei
   - 🇦🇱 AL 02 - lei
   - 🇦🇱 AL 03 - lei
+  - 🇦🇱 AL 04 - lei
+  - 🇦🇱 AL 05 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -47,5 +67,7 @@ proxy-groups:
   - 🇦🇱 AL 01 - lei
   - 🇦🇱 AL 02 - lei
   - 🇦🇱 AL 03 - lei
+  - 🇦🇱 AL 04 - lei
+  - 🇦🇱 AL 05 - lei
 rules:
 - MATCH,PROXIES
