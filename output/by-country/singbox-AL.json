@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - lei"
+        "🇦🇱 AL 01 - lei",
+        "🇦🇱 AL 02 - lei",
+        "🇦🇱 AL 03 - lei",
+        "🇦🇱 AL 04 - lei",
+        "🇦🇱 AL 05 - lei"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - lei"
+        "🇦🇱 AL 01 - lei",
+        "🇦🇱 AL 02 - lei",
+        "🇦🇱 AL 03 - lei",
+        "🇦🇱 AL 04 - lei",
+        "🇦🇱 AL 05 - lei"
       ],
       "url": "https://www.google.com/generate_204"
     },
