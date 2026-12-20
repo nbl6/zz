@@ -6,47 +6,43 @@ log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - lei
   type: vmess
-  server: 151.247.88.53
-  port: 1270
+  server: 151.247.88.69
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.88.53
+  servername: 151.247.88.69
 - name: 🇸🇪 SE 02 - lei
+  type: vmess
+  server: 151.247.88.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.60
+- name: 🇸🇪 SE 03 - lei
   type: ss
-  server: 45.159.13.18
+  server: 151.247.88.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 03 - lei
-  type: vmess
-  server: 45.159.13.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇸🇪 SE 04 - lei
-  type: vmess
-  server: 151.247.88.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.53
 - name: 🇸🇪 SE 05 - lei
   type: vmess
-  server: 151.247.88.26
+  server: 151.247.88.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -54,7 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.247.88.35
 - name: 🇸🇪 SE 06 - lei
   type: ss
   server: 151.247.88.27
@@ -63,39 +59,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇸🇪 SE 07 - lei
-  type: vmess
-  server: 151.247.88.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 45.159.13.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.60
 - name: 🇸🇪 SE 08 - lei
-  type: vmess
-  server: 151.247.88.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.62
-- name: 🇸🇪 SE 09 - lei
-  type: vmess
-  server: 151.247.88.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.60
-- name: 🇸🇪 SE 10 - lei
   type: vmess
   server: 62.93.166.148
   port: 1270
@@ -106,58 +76,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 11 - lei
-  type: vmess
-  server: 151.247.88.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 12 - lei
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 13 - lei
-  type: vmess
-  server: 151.247.88.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.62
-- name: 🇸🇪 SE 14 - lei
-  type: vmess
-  server: 151.247.88.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 15 - lei
-  type: vmess
-  server: 151.247.88.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.60
-- name: 🇸🇪 SE 16 - lei
+- name: 🇸🇪 SE 09 - lei
   type: vmess
   server: 45.159.13.6
   port: 11371
@@ -168,14 +87,80 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 17 - lei
+- name: 🇸🇪 SE 10 - lei
+  type: vmess
+  server: 151.247.88.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 11 - lei
+  type: vmess
+  server: 151.247.88.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 12 - lei
   type: ss
-  server: 45.159.13.9
+  server: 151.247.88.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 18 - lei
+- name: 🇸🇪 SE 13 - lei
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 14 - lei
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 15 - lei
+  type: vmess
+  server: 151.247.88.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.35
+- name: 🇸🇪 SE 16 - lei
+  type: vmess
+  server: 45.159.13.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 17 - lei
   type: vmess
   server: 151.247.88.87
   port: 11371
@@ -185,7 +170,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
+- name: 🇸🇪 SE 18 - lei
+  type: vmess
+  server: 62.93.166.169
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇸🇪 SE 19 - lei
   type: vmess
   server: 151.247.88.26
@@ -199,18 +195,7 @@ proxies:
   servername: ''
 - name: 🇸🇪 SE 20 - lei
   type: vmess
-  server: 151.247.88.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 21 - lei
-  type: vmess
-  server: 151.247.88.69
+  server: 151.247.88.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -218,7 +203,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.88.69
+  servername: 151.247.88.33
 proxy-groups:
 - name: PROXIES
   type: select
@@ -244,7 +229,6 @@ proxy-groups:
   - 🇸🇪 SE 18 - lei
   - 🇸🇪 SE 19 - lei
   - 🇸🇪 SE 20 - lei
-  - 🇸🇪 SE 21 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -270,6 +254,5 @@ proxy-groups:
   - 🇸🇪 SE 18 - lei
   - 🇸🇪 SE 19 - lei
   - 🇸🇪 SE 20 - lei
-  - 🇸🇪 SE 21 - lei
 rules:
 - MATCH,PROXIES
