@@ -28,17 +28,6 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇮🇩 ID 03 - lei
   type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 04 - lei
-  type: vmess
   server: 87.229.48.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -47,7 +36,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
+- name: 🇮🇩 ID 04 - lei
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 05 - lei
   type: vmess
   server: 87.229.48.6
@@ -61,17 +61,6 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 06 - lei
   type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇩 ID 07 - lei
-  type: vmess
   server: 87.229.48.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -81,10 +70,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇩 ID 08 - lei
+- name: 🇮🇩 ID 07 - lei
   type: vmess
-  server: 87.229.48.6
-  port: 11371
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -92,6 +81,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇮🇩 ID 08 - lei
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇮🇩 ID 09 - lei
   type: vmess
   server: 87.229.48.8
@@ -107,6 +107,39 @@ proxies:
   type: vmess
   server: 87.229.48.6
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇩 ID 11 - lei
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 12 - lei
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 13 - lei
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -129,6 +162,9 @@ proxy-groups:
   - 🇮🇩 ID 08 - lei
   - 🇮🇩 ID 09 - lei
   - 🇮🇩 ID 10 - lei
+  - 🇮🇩 ID 11 - lei
+  - 🇮🇩 ID 12 - lei
+  - 🇮🇩 ID 13 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -144,5 +180,8 @@ proxy-groups:
   - 🇮🇩 ID 08 - lei
   - 🇮🇩 ID 09 - lei
   - 🇮🇩 ID 10 - lei
+  - 🇮🇩 ID 11 - lei
+  - 🇮🇩 ID 12 - lei
+  - 🇮🇩 ID 13 - lei
 rules:
 - MATCH,PROXIES

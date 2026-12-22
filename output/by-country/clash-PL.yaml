@@ -5,71 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - lei
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 02 - lei
-  type: vmess
-  server: 178.95.224.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇵🇱 PL 03 - lei
-  type: vmess
-  server: 178.95.224.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.95.224.8
-- name: 🇵🇱 PL 04 - lei
   type: ss
-  server: 178.95.224.9
+  server: 84.20.4.84
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇱 PL 05 - lei
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 06 - lei
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 07 - lei
-  type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 08 - lei
+- name: 🇵🇱 PL 02 - lei
   type: vless
   server: 144.31.171.12
   port: 443
@@ -78,7 +20,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 09 - lei
+- name: 🇵🇱 PL 03 - lei
   type: vmess
   server: 178.95.224.15
   port: 11371
@@ -88,15 +30,47 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.95.224.15
-- name: 🇵🇱 PL 10 - lei
-  type: ss
-  server: 84.20.4.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  servername: None
+- name: 🇵🇱 PL 04 - lei
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
-- name: 🇵🇱 PL 11 - lei
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 05 - lei
+  type: vless
+  server: 82.41.162.15
+  port: 443
+  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
+  servername: 1907f0t.pl14.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 06 - lei
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 07 - lei
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 08 - lei
   type: vmess
   server: 84.20.4.84
   port: 1270
@@ -107,7 +81,23 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇱 PL 12 - lei
+- name: 🇵🇱 PL 09 - lei
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 10 - lei
+  type: ss
+  server: 178.95.224.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL 11 - lei
   type: vless
   server: 144.31.171.1
   port: 443
@@ -116,7 +106,27 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 12 - lei
+  type: vmess
+  server: 178.95.224.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.95.224.8
 - name: 🇵🇱 PL 13 - lei
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 14 - lei
   type: vless
   server: 144.31.171.12
   port: 443
@@ -125,15 +135,26 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 14 - lei
+- name: 🇵🇱 PL 15 - lei
   type: vless
-  server: 144.31.171.1
+  server: 144.31.171.20
   port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 16 - lei
+  type: vmess
+  server: 178.95.224.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.95.224.15
 proxy-groups:
 - name: PROXIES
   type: select
@@ -153,6 +174,8 @@ proxy-groups:
   - 🇵🇱 PL 12 - lei
   - 🇵🇱 PL 13 - lei
   - 🇵🇱 PL 14 - lei
+  - 🇵🇱 PL 15 - lei
+  - 🇵🇱 PL 16 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -172,5 +195,7 @@ proxy-groups:
   - 🇵🇱 PL 12 - lei
   - 🇵🇱 PL 13 - lei
   - 🇵🇱 PL 14 - lei
+  - 🇵🇱 PL 15 - lei
+  - 🇵🇱 PL 16 - lei
 rules:
 - MATCH,PROXIES
