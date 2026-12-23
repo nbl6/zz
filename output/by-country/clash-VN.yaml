@@ -31,13 +31,6 @@ proxies:
     public-key: gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇻🇳 VN 04 - lei
-  type: ss
-  server: 123.31.38.177
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -46,7 +39,6 @@ proxy-groups:
   - 🇻🇳 VN 01 - lei
   - 🇻🇳 VN 02 - lei
   - 🇻🇳 VN 03 - lei
-  - 🇻🇳 VN 04 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -55,6 +47,5 @@ proxy-groups:
   - 🇻🇳 VN 01 - lei
   - 🇻🇳 VN 02 - lei
   - 🇻🇳 VN 03 - lei
-  - 🇻🇳 VN 04 - lei
 rules:
 - MATCH,PROXIES
