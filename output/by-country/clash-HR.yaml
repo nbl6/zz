@@ -5,8 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇷 HR 01 - lei
+  type: ss
+  server: 82.47.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇷 HR 02 - lei
   type: vmess
-  server: 82.47.142.17
+  server: 82.47.142.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,14 +21,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.47.142.17
-- name: 🇭🇷 HR 02 - lei
-  type: ss
-  server: 82.47.142.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: 82.47.142.8
 - name: 🇭🇷 HR 03 - lei
   type: vmess
   server: 82.47.142.8
@@ -57,7 +57,7 @@ proxies:
   servername: 82.47.142.17
 - name: 🇭🇷 HR 06 - lei
   type: vmess
-  server: 82.47.142.8
+  server: 82.47.142.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -65,7 +65,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.47.142.8
+  servername: 82.47.142.17
 proxy-groups:
 - name: PROXIES
   type: select
