@@ -14,33 +14,29 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 217.119.143.10
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 02 - lei
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 217.119.143.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇵🇭 PH 03 - lei
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.119.143.8
-- name: 🇵🇭 PH 04 - lei
   type: vmess
   server: 217.119.143.10
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇵🇭 PH 04 - lei
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -58,11 +54,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 06 - lei
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -71,13 +67,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇵🇭 PH 07 - lei
-  type: ss
-  server: 217.119.143.20
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇭 PH 08 - lei
   type: vmess
   server: 217.119.143.10
   port: 1270
@@ -87,11 +76,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
+- name: 🇵🇭 PH 08 - lei
+  type: ss
+  server: 217.119.143.11
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇵🇭 PH 09 - lei
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -109,7 +105,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇵🇭 PH 11 - lei
   type: vmess
   server: 217.119.143.8
@@ -123,8 +119,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇵🇭 PH 12 - lei
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -153,7 +149,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 15 - lei
   type: vmess
   server: 217.119.143.10
@@ -165,57 +161,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇭 PH 16 - lei
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 17 - lei
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 18 - lei
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇵🇭 PH 19 - lei
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 20 - lei
-  type: ss
-  server: 217.119.143.11
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -236,11 +181,6 @@ proxy-groups:
   - 🇵🇭 PH 13 - lei
   - 🇵🇭 PH 14 - lei
   - 🇵🇭 PH 15 - lei
-  - 🇵🇭 PH 16 - lei
-  - 🇵🇭 PH 17 - lei
-  - 🇵🇭 PH 18 - lei
-  - 🇵🇭 PH 19 - lei
-  - 🇵🇭 PH 20 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -261,10 +201,5 @@ proxy-groups:
   - 🇵🇭 PH 13 - lei
   - 🇵🇭 PH 14 - lei
   - 🇵🇭 PH 15 - lei
-  - 🇵🇭 PH 16 - lei
-  - 🇵🇭 PH 17 - lei
-  - 🇵🇭 PH 18 - lei
-  - 🇵🇭 PH 19 - lei
-  - 🇵🇭 PH 20 - lei
 rules:
 - MATCH,PROXIES

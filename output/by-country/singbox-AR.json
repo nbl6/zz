@@ -6,16 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇷 AR 01 - lei",
-        "🇦🇷 AR 02 - lei"
+        "🇦🇷 AR 01 - lei"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇷 AR 01 - lei",
-        "🇦🇷 AR 02 - lei"
+        "🇦🇷 AR 01 - lei"
       ],
       "url": "https://www.google.com/generate_204"
     },

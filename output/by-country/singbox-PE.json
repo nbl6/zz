@@ -7,9 +7,7 @@
       "outbounds": [
         "auto",
         "🇵🇪 PE 01 - lei",
-        "🇵🇪 PE 02 - lei",
-        "🇵🇪 PE 03 - lei",
-        "🇵🇪 PE 04 - lei"
+        "🇵🇪 PE 02 - lei"
       ]
     },
     {
@@ -17,9 +15,7 @@
       "tag": "auto",
       "outbounds": [
         "🇵🇪 PE 01 - lei",
-        "🇵🇪 PE 02 - lei",
-        "🇵🇪 PE 03 - lei",
-        "🇵🇪 PE 04 - lei"
+        "🇵🇪 PE 02 - lei"
       ],
       "url": "https://www.google.com/generate_204"
     },

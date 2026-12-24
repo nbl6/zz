@@ -5,65 +5,33 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - lei
-  type: vmess
-  server: 104.17.0.1
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 02 - lei
-  type: vmess
-  server: 104.16.0.1
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 03 - lei
   type: vless
-  server: 172.67.156.147
+  server: icook.tw
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /tyxyws#TELEGRAM—MARAMBASHI—MARAMBASHI—MARAMBASHI—MARAMBASHI?ed=2560
+    path: /
     headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 04 - lei
-  type: vmess
-  server: 104.21.80.180
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 02 - lei
+  type: vless
+  server: 104.17.139.125
   port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /ws?ed=2048
+    path: /
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -71,8 +39,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - lei
   - 🌐 其他地区 (Other) 02 - lei
-  - 🌐 其他地区 (Other) 03 - lei
-  - 🌐 其他地区 (Other) 04 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -80,7 +46,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - lei
   - 🌐 其他地区 (Other) 02 - lei
-  - 🌐 其他地区 (Other) 03 - lei
-  - 🌐 其他地区 (Other) 04 - lei
 rules:
 - MATCH,PROXIES
