@@ -5,42 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇹 AT 01 - lei
-  type: ss
-  server: 31.77.117.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 02 - lei
-  type: vmess
-  server: 82.110.60.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇦🇹 AT 03 - lei
-  type: vmess
-  server: 82.110.60.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇦🇹 AT 04 - lei
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 05 - lei
   type: vmess
   server: 82.110.60.26
   port: 1270
@@ -51,10 +15,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇦🇹 AT 06 - lei
+- name: 🇦🇹 AT 02 - lei
   type: vmess
-  server: 31.77.117.17
-  port: 1270
+  server: 95.177.87.56
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -62,7 +26,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇹 AT 07 - lei
+- name: 🇦🇹 AT 03 - lei
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 04 - lei
   type: vmess
   server: 154.47.19.45
   port: 11371
@@ -73,7 +44,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇹 AT 08 - lei
+- name: 🇦🇹 AT 05 - lei
+  type: vmess
+  server: 82.110.60.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 06 - lei
   type: vmess
   server: 82.110.60.89
   port: 1270
@@ -84,6 +66,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.110.60.89
+- name: 🇦🇹 AT 07 - lei
+  type: vmess
+  server: 154.47.19.226
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 08 - lei
+  type: vmess
+  server: 82.110.60.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇦🇹 AT 09 - lei
   type: vmess
   server: 95.177.87.46
@@ -96,28 +100,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇹 AT 10 - lei
-  type: vmess
-  server: 82.110.60.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 31.77.117.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇦🇹 AT 11 - lei
-  type: vmess
-  server: 82.110.60.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.60.26
-- name: 🇦🇹 AT 12 - lei
   type: vmess
   server: 82.110.60.8
   port: 1270
@@ -128,24 +117,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇹 AT 13 - lei
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
-- name: 🇦🇹 AT 14 - lei
+- name: 🇦🇹 AT 12 - lei
   type: vmess
-  server: 82.110.60.42
-  port: 11371
+  server: 31.77.117.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
+- name: 🇦🇹 AT 13 - lei
+  type: vmess
+  server: 82.110.60.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.60.26
+- name: 🇦🇹 AT 14 - lei
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
 - name: 🇦🇹 AT 15 - lei
   type: vmess
   server: 82.110.60.69
@@ -159,7 +159,7 @@ proxies:
   servername: None
 - name: 🇦🇹 AT 16 - lei
   type: vmess
-  server: 95.177.87.56
+  server: 82.110.60.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -167,11 +167,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇦🇹 AT 17 - lei
   type: vmess
-  server: 82.110.60.89
-  port: 1270
+  server: 82.110.60.96
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -181,7 +181,7 @@ proxies:
   servername: None
 - name: 🇦🇹 AT 18 - lei
   type: vmess
-  server: 154.47.19.226
+  server: 82.110.60.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -189,7 +189,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select

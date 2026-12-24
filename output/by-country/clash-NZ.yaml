@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇿 NZ 01 - lei
-  type: ss
-  server: 151.241.36.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇿 NZ 02 - lei
   type: vmess
   server: 151.241.36.8
   port: 1270
@@ -22,14 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.241.36.8
-- name: 🇳🇿 NZ 03 - lei
-  type: ss
-  server: 151.241.36.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇿 NZ 04 - lei
+- name: 🇳🇿 NZ 02 - lei
   type: vmess
   server: 151.241.36.15
   port: 11371
@@ -40,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇳🇿 NZ 05 - lei
+- name: 🇳🇿 NZ 03 - lei
   type: vmess
   server: 62.93.164.113
   port: 1270
@@ -51,7 +37,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇿 NZ 06 - lei
+- name: 🇳🇿 NZ 04 - lei
   type: vmess
   server: 151.241.36.6
   port: 11371
@@ -62,7 +48,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇳🇿 NZ 07 - lei
+- name: 🇳🇿 NZ 05 - lei
+  type: ss
+  server: 151.241.36.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇿 NZ 06 - lei
   type: vmess
   server: 151.241.36.15
   port: 11371
@@ -84,7 +77,6 @@ proxy-groups:
   - 🇳🇿 NZ 04 - lei
   - 🇳🇿 NZ 05 - lei
   - 🇳🇿 NZ 06 - lei
-  - 🇳🇿 NZ 07 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -96,6 +88,5 @@ proxy-groups:
   - 🇳🇿 NZ 04 - lei
   - 🇳🇿 NZ 05 - lei
   - 🇳🇿 NZ 06 - lei
-  - 🇳🇿 NZ 07 - lei
 rules:
 - MATCH,PROXIES
