@@ -5,15 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 MX 01 - lei
-  type: ss
-  server: 151.242.20.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.242.20.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇲🇽 MX 02 - lei
   type: vmess
-  server: 151.242.20.33
+  server: 151.242.20.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -21,37 +25,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.33
+  servername: None
 - name: 🇲🇽 MX 03 - lei
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 04 - lei
-  type: vmess
-  server: 151.242.20.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.33
-- name: 🇲🇽 MX 05 - lei
-  type: vmess
-  server: 151.242.20.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇲🇽 MX 06 - lei
   type: vmess
   server: 151.242.20.8
   port: 1270
@@ -62,9 +37,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.242.20.8
-- name: 🇲🇽 MX 07 - lei
+- name: 🇲🇽 MX 04 - lei
   type: vmess
-  server: 151.242.20.8
+  server: 151.242.20.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -72,19 +47,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 08 - lei
+  servername: None
+- name: 🇲🇽 MX 05 - lei
   type: vmess
-  server: 151.242.20.8
-  port: 1270
+  server: 151.242.20.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 09 - lei
+  servername: 151.242.20.24
+- name: 🇲🇽 MX 06 - lei
   type: vmess
   server: 151.242.20.24
   port: 11371
@@ -95,6 +70,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇲🇽 MX 07 - lei
+  type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 08 - lei
+  type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 09 - lei
+  type: vmess
+  server: 151.242.20.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.33
 - name: 🇲🇽 MX 10 - lei
   type: ss
   server: 151.242.20.27
@@ -104,7 +112,18 @@ proxies:
   udp: true
 - name: 🇲🇽 MX 11 - lei
   type: vmess
-  server: 151.242.20.8
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 12 - lei
+  type: vmess
+  server: 151.242.20.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -112,8 +131,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.8
-- name: 🇲🇽 MX 12 - lei
+  servername: None
+- name: 🇲🇽 MX 13 - lei
   type: vmess
   server: 151.242.20.15
   port: 11371
@@ -124,6 +143,56 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇲🇽 MX 14 - lei
+  type: ss
+  server: 151.242.20.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 15 - lei
+  type: vmess
+  server: 151.242.20.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.15
+- name: 🇲🇽 MX 16 - lei
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 17 - lei
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 18 - lei
+  type: ss
+  server: 151.242.20.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 19 - lei
+  type: vmess
+  server: 151.242.20.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -141,6 +210,13 @@ proxy-groups:
   - 🇲🇽 MX 10 - lei
   - 🇲🇽 MX 11 - lei
   - 🇲🇽 MX 12 - lei
+  - 🇲🇽 MX 13 - lei
+  - 🇲🇽 MX 14 - lei
+  - 🇲🇽 MX 15 - lei
+  - 🇲🇽 MX 16 - lei
+  - 🇲🇽 MX 17 - lei
+  - 🇲🇽 MX 18 - lei
+  - 🇲🇽 MX 19 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -158,5 +234,12 @@ proxy-groups:
   - 🇲🇽 MX 10 - lei
   - 🇲🇽 MX 11 - lei
   - 🇲🇽 MX 12 - lei
+  - 🇲🇽 MX 13 - lei
+  - 🇲🇽 MX 14 - lei
+  - 🇲🇽 MX 15 - lei
+  - 🇲🇽 MX 16 - lei
+  - 🇲🇽 MX 17 - lei
+  - 🇲🇽 MX 18 - lei
+  - 🇲🇽 MX 19 - lei
 rules:
 - MATCH,PROXIES
