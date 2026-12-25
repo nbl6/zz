@@ -13,7 +13,7 @@ proxies:
   udp: true
 - name: 🇱🇺 LU 02 - lei
   type: vmess
-  server: 158.173.198.8
+  server: 158.173.198.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -24,7 +24,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇱🇺 LU 03 - lei
   type: vmess
-  server: 158.173.198.17
+  server: 158.173.198.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -33,20 +33,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇺 LU 04 - lei
-  type: vless
-  server: 104.21.90.210
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,7 +41,6 @@ proxy-groups:
   - 🇱🇺 LU 01 - lei
   - 🇱🇺 LU 02 - lei
   - 🇱🇺 LU 03 - lei
-  - 🇱🇺 LU 04 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -64,6 +49,5 @@ proxy-groups:
   - 🇱🇺 LU 01 - lei
   - 🇱🇺 LU 02 - lei
   - 🇱🇺 LU 03 - lei
-  - 🇱🇺 LU 04 - lei
 rules:
 - MATCH,PROXIES
