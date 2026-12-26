@@ -14,32 +14,33 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - lei
-  type: ss
-  server: 136.176.200.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - lei
-  type: vless
-  server: 173.245.49.24
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  type: vmess
+  server: 136.176.200.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 03 - lei
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - lei
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -49,8 +50,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 05 - lei
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -60,8 +61,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 06 - lei
   type: vmess
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -71,19 +72,19 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 07 - lei
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 08 - lei
   type: vmess
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -93,19 +94,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 09 - lei
   type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 10 - lei
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -113,10 +103,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 11 - lei
+- name: 🇹🇼 中国台湾 (Taiwan) 10 - lei
   type: vmess
   server: 136.176.200.8
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 11 - lei
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -126,24 +127,6 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 12 - lei
   type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 13 - lei
-  type: ss
-  server: 136.176.200.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇼 中国台湾 (Taiwan) 14 - lei
-  type: vmess
   server: 136.176.200.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -152,19 +135,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 15 - lei
-  type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 16 - lei
+- name: 🇹🇼 中国台湾 (Taiwan) 13 - lei
   type: vmess
   server: 136.176.200.6
   port: 11371
@@ -174,54 +146,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 17 - lei
-  type: vmess
-  server: 136.176.200.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 18 - lei
+- name: 🇹🇼 中国台湾 (Taiwan) 14 - lei
   type: vmess
-  server: 136.176.200.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 19 - lei
-  type: vmess
-  server: 136.176.200.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 20 - lei
-  type: vmess
-  server: 136.176.200.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 21 - lei
-  type: vmess
-  server: 136.176.200.15
+  server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -229,7 +157,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -249,13 +177,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 12 - lei
   - 🇹🇼 中国台湾 (Taiwan) 13 - lei
   - 🇹🇼 中国台湾 (Taiwan) 14 - lei
-  - 🇹🇼 中国台湾 (Taiwan) 15 - lei
-  - 🇹🇼 中国台湾 (Taiwan) 16 - lei
-  - 🇹🇼 中国台湾 (Taiwan) 17 - lei
-  - 🇹🇼 中国台湾 (Taiwan) 18 - lei
-  - 🇹🇼 中国台湾 (Taiwan) 19 - lei
-  - 🇹🇼 中国台湾 (Taiwan) 20 - lei
-  - 🇹🇼 中国台湾 (Taiwan) 21 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -275,12 +196,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 12 - lei
   - 🇹🇼 中国台湾 (Taiwan) 13 - lei
   - 🇹🇼 中国台湾 (Taiwan) 14 - lei
-  - 🇹🇼 中国台湾 (Taiwan) 15 - lei
-  - 🇹🇼 中国台湾 (Taiwan) 16 - lei
-  - 🇹🇼 中国台湾 (Taiwan) 17 - lei
-  - 🇹🇼 中国台湾 (Taiwan) 18 - lei
-  - 🇹🇼 中国台湾 (Taiwan) 19 - lei
-  - 🇹🇼 中国台湾 (Taiwan) 20 - lei
-  - 🇹🇼 中国台湾 (Taiwan) 21 - lei
 rules:
 - MATCH,PROXIES

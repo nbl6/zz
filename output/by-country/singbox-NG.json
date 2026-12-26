@@ -6,18 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇬 NG 01 - lei",
-        "🇳🇬 NG 02 - lei",
-        "🇳🇬 NG 03 - lei"
+        "🇳🇬 NG 01 - lei"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇬 NG 01 - lei",
-        "🇳🇬 NG 02 - lei",
-        "🇳🇬 NG 03 - lei"
+        "🇳🇬 NG 01 - lei"
       ],
       "url": "https://www.google.com/generate_204"
     },
