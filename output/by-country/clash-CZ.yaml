@@ -40,6 +40,15 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: arubcheck2.footballfantasyforum.com
+- name: 🇨🇿 CZ 05 - lei
+  type: vless
+  server: 81.2.237.88
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: arubcheck2.footballfantasyforum.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +58,7 @@ proxy-groups:
   - 🇨🇿 CZ 02 - lei
   - 🇨🇿 CZ 03 - lei
   - 🇨🇿 CZ 04 - lei
+  - 🇨🇿 CZ 05 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -58,5 +68,6 @@ proxy-groups:
   - 🇨🇿 CZ 02 - lei
   - 🇨🇿 CZ 03 - lei
   - 🇨🇿 CZ 04 - lei
+  - 🇨🇿 CZ 05 - lei
 rules:
 - MATCH,PROXIES
