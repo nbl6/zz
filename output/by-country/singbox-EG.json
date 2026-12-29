@@ -7,7 +7,9 @@
       "outbounds": [
         "auto",
         "🇪🇬 EG 01 - lei",
-        "🇪🇬 EG 02 - lei"
+        "🇪🇬 EG 02 - lei",
+        "🇪🇬 EG 03 - lei",
+        "🇪🇬 EG 04 - lei"
       ]
     },
     {
@@ -15,7 +17,9 @@
       "tag": "auto",
       "outbounds": [
         "🇪🇬 EG 01 - lei",
-        "🇪🇬 EG 02 - lei"
+        "🇪🇬 EG 02 - lei",
+        "🇪🇬 EG 03 - lei",
+        "🇪🇬 EG 04 - lei"
       ],
       "url": "https://www.google.com/generate_204"
     },
