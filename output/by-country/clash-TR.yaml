@@ -37,16 +37,6 @@ proxies:
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 04 - lei
   type: vmess
-  server: 185.255.94.206
-  port: 64208
-  uuid: 73b02ddf-75c5-4692-86b0-3255375bd938
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 05 - lei
-  type: vmess
   server: 168.222.66.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -56,6 +46,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 05 - lei
+  type: vmess
+  server: 185.255.94.206
+  port: 64208
+  uuid: 73b02ddf-75c5-4692-86b0-3255375bd938
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇹🇷 土耳其 (Turkey) 06 - lei
   type: vmess
   server: 185.255.94.206

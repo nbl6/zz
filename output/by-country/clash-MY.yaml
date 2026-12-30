@@ -5,19 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 MY 01 - lei
-  type: vmess
-  server: 151.244.14.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇲🇾 MY 02 - lei
   type: vmess
-  server: 151.244.14.17
+  server: 152.233.3.33
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,7 +24,7 @@ proxies:
   servername: ''
 - name: 🇲🇾 MY 03 - lei
   type: vmess
-  server: 151.244.14.8
+  server: 151.244.14.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.14.8
+  servername: None
 - name: 🇲🇾 MY 04 - lei
   type: ss
   server: 151.244.14.9
@@ -46,7 +42,7 @@ proxies:
   udp: true
 - name: 🇲🇾 MY 05 - lei
   type: vmess
-  server: 152.233.3.33
+  server: 151.244.14.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -67,20 +63,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇾 MY 07 - lei
-  type: ss
-  server: 152.233.3.33
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇾 MY 08 - lei
-  type: ss
-  server: 151.244.14.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇾 MY 09 - lei
   type: vmess
   server: 151.244.14.8
   port: 1270
@@ -91,6 +73,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇲🇾 MY 08 - lei
+  type: vmess
+  server: 151.244.14.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇾 MY 09 - lei
+  type: vmess
+  server: 151.244.14.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.14.8
+- name: 🇲🇾 MY 10 - lei
+  type: ss
+  server: 152.233.3.33
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -105,6 +116,7 @@ proxy-groups:
   - 🇲🇾 MY 07 - lei
   - 🇲🇾 MY 08 - lei
   - 🇲🇾 MY 09 - lei
+  - 🇲🇾 MY 10 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -119,5 +131,6 @@ proxy-groups:
   - 🇲🇾 MY 07 - lei
   - 🇲🇾 MY 08 - lei
   - 🇲🇾 MY 09 - lei
+  - 🇲🇾 MY 10 - lei
 rules:
 - MATCH,PROXIES
