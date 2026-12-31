@@ -6,18 +6,18 @@ log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - lei
   type: vmess
-  server: 158.247.239.153
-  port: 1270
+  server: 158.247.233.85
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 158.247.233.85
 - name: 🇰🇷 韩国 (South Korea) 02 - lei
   type: vmess
-  server: 158.247.218.240
+  server: 64.176.226.66
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇰🇷 韩国 (South Korea) 03 - lei
   type: vmess
   server: 158.247.218.240
@@ -36,17 +36,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 04 - lei
-  type: ss
-  server: 158.247.239.153
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇷 韩国 (South Korea) 05 - lei
   type: vmess
-  server: 141.164.54.56
+  server: 158.247.233.85
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -54,25 +47,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 141.164.54.56
+  servername: None
+- name: 🇰🇷 韩国 (South Korea) 05 - lei
+  type: ss
+  server: 141.164.37.134
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇰🇷 韩国 (South Korea) 06 - lei
   type: vmess
-  server: 140.238.2.81
-  port: 39892
-  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
-    headers:
-      Host: www.bing.com
-- name: 🇰🇷 韩国 (South Korea) 07 - lei
-  type: vmess
-  server: 141.164.54.56
+  server: 158.247.239.153
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -80,10 +65,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 141.164.54.56
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 07 - lei
+  type: vmess
+  server: 158.247.239.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇰🇷 韩国 (South Korea) 08 - lei
   type: vmess
-  server: 141.164.37.134
+  server: 158.247.233.85
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -93,6 +89,28 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 09 - lei
+  type: vmess
+  server: 158.247.225.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.247.225.206
+- name: 🇰🇷 韩国 (South Korea) 10 - lei
+  type: vmess
+  server: 141.164.54.56
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 11 - lei
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -105,18 +123,7 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 10 - lei
-  type: vmess
-  server: 158.247.239.153
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇰🇷 韩国 (South Korea) 11 - lei
+- name: 🇰🇷 韩国 (South Korea) 12 - lei
   type: vmess
   server: 158.247.233.85
   port: 11371
@@ -127,20 +134,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 12 - lei
-  type: vmess
-  server: 158.247.233.85
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.247.233.85
 - name: 🇰🇷 韩国 (South Korea) 13 - lei
   type: vmess
-  server: 158.247.218.240
+  server: 158.247.239.153
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -159,11 +155,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 15 - lei
   type: vmess
-  server: 141.164.54.56
-  port: 11371
+  server: 141.164.34.105
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -172,6 +168,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 16 - lei
+  type: ss
+  server: 141.164.54.56
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 17 - lei
   type: vmess
   server: 141.164.54.56
   port: 11371
@@ -182,81 +185,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 17 - lei
-  type: vmess
-  server: 158.247.233.85
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 18 - lei
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 19 - lei
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 20 - lei
-  type: vmess
-  server: 64.176.226.66
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 21 - lei
-  type: vmess
-  server: 140.238.2.81
-  port: 39892
-  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
-    headers:
-      Host: None
-- name: 🇰🇷 韩国 (South Korea) 22 - lei
-  type: vmess
-  server: 141.164.54.56
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇰🇷 韩国 (South Korea) 23 - lei
   type: vmess
   server: 140.238.2.81
   port: 39892
@@ -271,16 +200,9 @@ proxies:
     path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
     headers:
       Host: www.bing.com
-- name: 🇰🇷 韩国 (South Korea) 24 - lei
-  type: ss
-  server: 141.164.37.134
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇷 韩国 (South Korea) 25 - lei
+- name: 🇰🇷 韩国 (South Korea) 19 - lei
   type: vmess
-  server: 141.164.34.105
+  server: 158.247.239.153
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -288,28 +210,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 141.164.34.105
-- name: 🇰🇷 韩国 (South Korea) 26 - lei
-  type: ss
-  server: 141.164.54.56
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇷 韩国 (South Korea) 27 - lei
+  servername: 158.247.239.153
+- name: 🇰🇷 韩国 (South Korea) 20 - lei
   type: vmess
-  server: 158.247.225.206
-  port: 1270
+  server: 141.164.54.56
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇰🇷 韩国 (South Korea) 28 - lei
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 21 - lei
   type: vmess
-  server: 141.164.54.56
+  server: 158.247.218.240
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -318,7 +233,51 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 29 - lei
+- name: 🇰🇷 韩国 (South Korea) 22 - lei
+  type: vmess
+  server: 141.164.37.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 23 - lei
+  type: vmess
+  server: 141.164.54.56
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇰🇷 韩国 (South Korea) 24 - lei
+  type: vmess
+  server: 158.247.218.240
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇰🇷 韩国 (South Korea) 25 - lei
+  type: vmess
+  server: 158.247.218.240
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 26 - lei
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -331,18 +290,64 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 30 - lei
+- name: 🇰🇷 韩国 (South Korea) 27 - lei
+  type: vmess
+  server: 140.238.2.81
+  port: 39892
+  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
+    headers:
+      Host: None
+- name: 🇰🇷 韩国 (South Korea) 28 - lei
   type: vmess
   server: 158.247.233.85
-  port: 11371
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 158.247.233.85
+- name: 🇰🇷 韩国 (South Korea) 29 - lei
+  type: ss
+  server: 158.247.239.153
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 30 - lei
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 31 - lei
+  type: vmess
+  server: 158.247.225.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇰🇷 韩国 (South Korea) 32 - lei
   type: vmess
   server: 64.176.226.66
   port: 1270
@@ -353,16 +358,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 32 - lei
-  type: vmess
-  server: 129.154.61.196
-  port: 800
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 33 - lei
   type: ss
   server: 158.247.239.153
@@ -372,7 +367,7 @@ proxies:
   udp: true
 - name: 🇰🇷 韩国 (South Korea) 34 - lei
   type: vmess
-  server: 64.176.226.66
+  server: 158.247.233.85
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -380,54 +375,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 35 - lei
   type: vmess
-  server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 36 - lei
-  type: vmess
-  server: 158.247.239.153
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 37 - lei
-  type: vmess
-  server: 141.164.37.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 141.164.37.134
-- name: 🇰🇷 韩国 (South Korea) 38 - lei
-  type: vmess
-  server: 158.247.218.240
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 39 - lei
-  type: vmess
-  server: 158.247.233.85
+  server: 64.176.226.66
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -476,10 +427,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 33 - lei
   - 🇰🇷 韩国 (South Korea) 34 - lei
   - 🇰🇷 韩国 (South Korea) 35 - lei
-  - 🇰🇷 韩国 (South Korea) 36 - lei
-  - 🇰🇷 韩国 (South Korea) 37 - lei
-  - 🇰🇷 韩国 (South Korea) 38 - lei
-  - 🇰🇷 韩国 (South Korea) 39 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -520,9 +467,5 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 33 - lei
   - 🇰🇷 韩国 (South Korea) 34 - lei
   - 🇰🇷 韩国 (South Korea) 35 - lei
-  - 🇰🇷 韩国 (South Korea) 36 - lei
-  - 🇰🇷 韩国 (South Korea) 37 - lei
-  - 🇰🇷 韩国 (South Korea) 38 - lei
-  - 🇰🇷 韩国 (South Korea) 39 - lei
 rules:
 - MATCH,PROXIES

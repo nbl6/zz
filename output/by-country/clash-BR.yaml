@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - lei
   type: vmess
-  server: 151.244.213.35
+  server: 151.244.213.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,18 +17,7 @@ proxies:
   servername: None
 - name: 🇧🇷 BR 02 - lei
   type: vmess
-  server: 151.244.213.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇷 BR 03 - lei
-  type: vmess
-  server: 151.244.213.6
+  server: 151.244.213.51
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -37,29 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 04 - lei
-  type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇷 BR 05 - lei
-  type: vmess
-  server: 151.244.213.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.8
-- name: 🇧🇷 BR 06 - lei
+- name: 🇧🇷 BR 03 - lei
   type: vmess
   server: 151.244.213.17
   port: 1270
@@ -70,7 +37,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.244.213.17
-- name: 🇧🇷 BR 07 - lei
+- name: 🇧🇷 BR 04 - lei
   type: vmess
   server: 151.244.213.15
   port: 11371
@@ -81,31 +48,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 08 - lei
+- name: 🇧🇷 BR 05 - lei
   type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.26
-- name: 🇧🇷 BR 09 - lei
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.62
-- name: 🇧🇷 BR 10 - lei
-  type: vmess
-  server: 151.244.213.51
+  server: 151.244.213.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -114,7 +59,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 11 - lei
+- name: 🇧🇷 BR 06 - lei
   type: vmess
   server: 151.244.213.42
   port: 11371
@@ -125,9 +70,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 12 - lei
+- name: 🇧🇷 BR 07 - lei
   type: vmess
-  server: 151.244.213.53
+  server: 151.245.115.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -135,8 +80,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.53
-- name: 🇧🇷 BR 13 - lei
+  servername: None
+- name: 🇧🇷 BR 08 - lei
   type: vmess
   server: 151.244.213.33
   port: 11371
@@ -147,9 +92,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 14 - lei
+- name: 🇧🇷 BR 09 - lei
   type: vmess
-  server: 151.244.213.44
+  server: 151.244.213.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -157,8 +102,30 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.44
-- name: 🇧🇷 BR 15 - lei
+  servername: None
+- name: 🇧🇷 BR 10 - lei
+  type: vmess
+  server: 103.14.27.207
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇷 BR 11 - lei
+  type: vmess
+  server: 103.88.232.55
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 12 - lei
   type: ss
   server: 103.14.27.239
   port: 19999
@@ -182,9 +149,6 @@ proxy-groups:
   - 🇧🇷 BR 10 - lei
   - 🇧🇷 BR 11 - lei
   - 🇧🇷 BR 12 - lei
-  - 🇧🇷 BR 13 - lei
-  - 🇧🇷 BR 14 - lei
-  - 🇧🇷 BR 15 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -202,8 +166,5 @@ proxy-groups:
   - 🇧🇷 BR 10 - lei
   - 🇧🇷 BR 11 - lei
   - 🇧🇷 BR 12 - lei
-  - 🇧🇷 BR 13 - lei
-  - 🇧🇷 BR 14 - lei
-  - 🇧🇷 BR 15 - lei
 rules:
 - MATCH,PROXIES
