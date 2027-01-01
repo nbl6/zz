@@ -6,6 +6,20 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - lei
   type: vless
+  server: sub2.veylr.org
+  port: 8443
+  uuid: dac794b9-5b6a-4015-9efc-df2f1b3a82f8
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: sub2.veylr.org
+  network: ws
+  ws-opts:
+    path: /api/v2/updates?ed=2560fp=chrome
+    headers:
+      Host: veylr.org
+- name: 🇷🇺 俄罗斯 (Russia) 02 - lei
+  type: vless
   server: 95.129.236.176
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
@@ -18,49 +32,21 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
-- name: 🇷🇺 俄罗斯 (Russia) 02 - lei
-  type: vless
-  server: 91.215.42.128
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.dobrotogether.fun
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
 - name: 🇷🇺 俄罗斯 (Russia) 03 - lei
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 04 - lei
   type: ss
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
   password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 05 - lei
-  type: vless
-  server: 91.215.42.128
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+- name: 🇷🇺 俄罗斯 (Russia) 04 - lei
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.dobrotogether.fun
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 06 - lei
+- name: 🇷🇺 俄罗斯 (Russia) 05 - lei
   type: vless
   server: 201.24.113.15
   port: 7443
@@ -74,7 +60,7 @@ proxies:
     path: /api
     headers:
       Host: rockdash113.argonaft2.online
-- name: 🇷🇺 俄罗斯 (Russia) 07 - lei
+- name: 🇷🇺 俄罗斯 (Russia) 06 - lei
   type: ss
   server: 136.176.124.9
   port: 19999
@@ -92,7 +78,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - lei
   - 🇷🇺 俄罗斯 (Russia) 05 - lei
   - 🇷🇺 俄罗斯 (Russia) 06 - lei
-  - 🇷🇺 俄罗斯 (Russia) 07 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -104,6 +89,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - lei
   - 🇷🇺 俄罗斯 (Russia) 05 - lei
   - 🇷🇺 俄罗斯 (Russia) 06 - lei
-  - 🇷🇺 俄罗斯 (Russia) 07 - lei
 rules:
 - MATCH,PROXIES
