@@ -17,15 +17,8 @@ proxies:
   ws-opts:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
     headers:
-      Host: aws23-5f99.ir-learn.com
+      Host: 34.255.236.200
 - name: 🇮🇪 IE 02 - lei
-  type: ss
-  server: 151.245.149.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 IE 03 - lei
   type: vmess
   server: 151.245.149.8
   port: 1270
@@ -36,25 +29,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇮🇪 IE 04 - lei
-  type: ss
-  server: 20.234.5.213
+- name: 🇮🇪 IE 03 - lei
+  type: vless
+  server: 34.255.236.200
   port: 443
-  cipher: chacha20-ietf-poly1305
-  password: Nbv46zeuryMQmNoS
-  udp: true
-- name: 🇮🇪 IE 05 - lei
-  type: vmess
-  server: 151.245.149.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇮🇪 IE 06 - lei
+  servername: aws23-5f99.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+    headers:
+      Host: aws23-5f99.ir-learn.com
+- name: 🇮🇪 IE 04 - lei
   type: vless
   server: aws23-5f99.ir-learn.com
   port: 443
@@ -68,7 +57,7 @@ proxies:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
     headers:
       Host: aws23-5f99.ir-learn.com
-- name: 🇮🇪 IE 07 - lei
+- name: 🇮🇪 IE 05 - lei
   type: vless
   server: 34.255.236.200
   port: 443
@@ -82,6 +71,27 @@ proxies:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
     headers:
       Host: 34.255.236.200
+- name: 🇮🇪 IE 06 - lei
+  type: vless
+  server: 34.255.236.200
+  port: 443
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws23-5f99.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+    headers:
+      Host: 34.255.236.200
+- name: 🇮🇪 IE 07 - lei
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇮🇪 IE 08 - lei
   type: vless
   server: 34.255.236.200
@@ -95,28 +105,7 @@ proxies:
   ws-opts:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
     headers:
-      Host: 34.255.236.200
-- name: 🇮🇪 IE 09 - lei
-  type: vless
-  server: 34.255.236.200
-  port: 443
-  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws23-5f99.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
-    headers:
       Host: aws23-5f99.ir-learn.com
-- name: 🇮🇪 IE 10 - lei
-  type: ss
-  server: 20.234.5.213
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: Nbv46zeuryMQmNoS
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -130,8 +119,6 @@ proxy-groups:
   - 🇮🇪 IE 06 - lei
   - 🇮🇪 IE 07 - lei
   - 🇮🇪 IE 08 - lei
-  - 🇮🇪 IE 09 - lei
-  - 🇮🇪 IE 10 - lei
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -145,7 +132,5 @@ proxy-groups:
   - 🇮🇪 IE 06 - lei
   - 🇮🇪 IE 07 - lei
   - 🇮🇪 IE 08 - lei
-  - 🇮🇪 IE 09 - lei
-  - 🇮🇪 IE 10 - lei
 rules:
 - MATCH,PROXIES
